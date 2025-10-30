@@ -1,0 +1,15 @@
+---
+title: Accessibility Validation Flow
+---
+
+%% Purpose: Show how accessibility validation is integrated into the RPA workflow
+flowchart TD
+    A[After Each Form Submission] --> B[Capture Playwright Accessibility Snapshot]
+    B --> C[Store Snapshot by Round]
+    C --> D[Detect Accessibility Issues]
+    D --> E[Log Issues/Regressions]
+    E --> F[Include in Final Report]
+    F --> G[Developer/QA Review]
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style G fill:#bbf,stroke:#333,stroke-width:2px

@@ -1,0 +1,28 @@
+---
+title: RPA Automation Overview
+---
+
+%% Purpose: High-level overview of the RPA Challenge automation solution
+flowchart TD
+    A[Start: Developer Onboarding] --> B[Understand Project Purpose]
+    B --> C[Review Directory Structure]
+    C --> D[Explore Key Modules]
+    D --> E[Run Playwright Tests]
+    E --> F[Automate RPA Challenge]
+    F --> G[Accessibility Validation]
+    G --> H[Review Reports & Results]
+    H --> I[Contribute New Features]
+
+    subgraph Key Modules
+      D1[src/playwright/ - Playwright utilities]
+      D2[src/services/ - Shared services]
+      D3[src/rpa/ - RPA logic]
+      D4[tests/rpa/ - Tests]
+    end
+    D --> D1
+    D --> D2
+    D --> D3
+    D --> D4
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style I fill:#bbf,stroke:#333,stroke-width:2px

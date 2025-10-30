@@ -1,0 +1,22 @@
+---
+title: RPA Challenge Automation Flow
+---
+
+%% Purpose: Show the step-by-step flow of the RPA Challenge automation
+flowchart TD
+    A[Start Test] --> B[Load Spreadsheet Data]
+    B --> C[Open RPA Challenge Site]
+    C --> D[Click Start Button]
+    D --> E{For Each Round}
+    E --> F[Match Form Labels to Data Columns]
+    F --> G[Fill Form Fields]
+    G --> H[Submit Form]
+    H --> I[Capture Accessibility Snapshot]
+    I --> J{More Rounds?}
+    J -- Yes --> F
+    J -- No --> K[Wait for Results]
+    K --> L[Capture Final Report]
+    L --> M[End]
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style M fill:#bbf,stroke:#333,stroke-width:2px
