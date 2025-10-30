@@ -1,0 +1,28 @@
+{
+  "name": "playwright-mcp-poc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "npx playwright test",
+    "test:unit": "npx playwright test tests/unit",
+    "test:integration": "npx playwright test tests/integration",
+    "test:contract": "npx playwright test tests/contract",
+    "lint": "eslint src --ext .js,.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.43.1",
+    "dotenv": "^16.4.5",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.56.0"
+  },
+  "dependencies": {
+    "axe-core": "^4.8.2"
+  }
+}

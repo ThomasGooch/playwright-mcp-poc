@@ -4,6 +4,16 @@ dist/
 build/
 *.log
 .env*
+# Node.js
+node_modules/
+dist/
+build/
+output/
+*.log
+.env
+.env.*
+*.tsbuildinfo
+*.tgz
 
 # VS Code
 .vscode/

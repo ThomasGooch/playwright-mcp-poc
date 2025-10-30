@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  mcp-server:
+    image: mcr.microsoft.com/playwright:mcp-latest
+    ports:
+      - "3000:3000"
+    environment:
+      - MCP_API_KEY=your-api-key-here
+    volumes:
+      - ./:/workspace
+  node:
+    image: node:20
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    command: tail -f /dev/null
