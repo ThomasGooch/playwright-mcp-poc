@@ -27,11 +27,16 @@
 **Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
 **Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
 
+
 ## Constitution Check
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- TDD enforced: All new code must have failing tests before implementation.
+- Testing standards: Unit, integration, and contract tests required where applicable; coverage thresholds enforced.
+- UX consistency: User-facing features must follow design and accessibility standards.
+- Performance: Features must meet defined performance criteria; no regressions allowed without review.
+- Code quality: Code must be readable, modular, and follow style guides.
 
 ## Project Structure
 

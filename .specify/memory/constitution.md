@@ -1,50 +1,34 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+
+
+
+# Playwright MCP POC Constitution
+
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Test Driven Development (TDD)
+All new code MUST be developed using TDD: tests are written before implementation, must fail initially, and only then is code written to pass them. The Red-Green-Refactor cycle is strictly enforced for all features and bug fixes. Rationale: Ensures code correctness, prevents regressions, and enables safe refactoring.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Testing Standards
+All code MUST meet project-wide testing standards: unit, integration, and contract tests are required where applicable. Tests MUST be automated, repeatable, and included in CI. Coverage thresholds MUST be defined and enforced. Rationale: High test coverage and automation ensure reliability and maintainability.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. User Experience Consistency
+User-facing features MUST provide a consistent and accessible experience. All UI/UX changes require review for adherence to established design patterns, accessibility standards, and usability best practices. Rationale: Consistency and accessibility drive user trust and reduce support burden.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance Requirements
+All features MUST meet defined performance criteria (e.g., response time, resource usage). Performance regressions are not permitted without explicit review and justification. Rationale: Predictable performance is essential for user satisfaction and scalability.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Code Quality and Maintainability
+Code MUST be readable, modular, and adhere to project style guides. Refactoring is encouraged when it improves clarity or maintainability, provided all tests pass. Rationale: High code quality reduces defects and accelerates onboarding.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Additional Constraints
+All dependencies MUST be approved and tracked. Security best practices MUST be followed. Any deviation from these constraints requires explicit approval and documentation.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
+All code changes require peer review. Pull requests MUST pass all tests and meet coverage and performance gates before merge. Reviews MUST verify adherence to all principles above.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other project practices. Amendments require documentation, team approval, and a migration plan if breaking changes are introduced. All PRs and reviews MUST verify compliance with these principles. Versioning follows semantic rules: MAJOR for breaking/removal, MINOR for new/expanded principles, PATCH for clarifications. Use this document as the source of truth for all quality and workflow decisions.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-10-30: Original ratification date unknown, please supply. | **Last Amended**: 2025-10-30
