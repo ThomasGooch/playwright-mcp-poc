@@ -18,11 +18,12 @@
   "description": "",
   "devDependencies": {
     "@playwright/test": "^1.43.1",
-    "dotenv": "^16.4.5",
     "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
     "eslint": "^8.56.0"
   },
   "dependencies": {
-    "axe-core": "^4.8.2"
+    "axe-core": "^4.11.0",
+    "xlsx": "^0.18.5"
   }
 }
